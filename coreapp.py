@@ -39,10 +39,10 @@ app = Dash(
     ],
     title="Plantly",
 )
+
 # API
 server = app.server
 latest_humidity_data = {}
-
 
 # API receives humidity data
 @server.route("/api/sensor", methods=["POST"])

@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 
 
-# Information Card
+# Information Card(Top-Right)
 def build_info_card(past_7days_df, today_hourly_df, now):
     rain_5days = past_7days_df["precipitation_sum"].tail(5).sum()
     df_12h = today_hourly_df[
@@ -46,7 +46,7 @@ def build_info_card(past_7days_df, today_hourly_df, now):
     return rain_5days, temp_max_12h, temp_min_12h, rain_start_time
 
 
-# insight Card
+# insight Card(Top-Left)
 def build_insight_card(
     rain_start_time, rain_5days, temp_max_12h, daily_dataframe, today
 ):
