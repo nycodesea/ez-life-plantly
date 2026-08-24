@@ -6,7 +6,7 @@
 
 ## 🖼️ スクリーンショット
 
-![Plantly スクリーンショット](C:/Users/nyank/Documents/Programming/Plantly/Japanese/assets/screenshot.png)
+![Plantly スクリーンショット](assets/screenshot.png)
 
 ## 🌿 機能
 
@@ -68,21 +68,14 @@ http://localhost:8050
 ## 🛠️ 使用技術
 
 - [Open-Meteo](https://open-meteo.com/) - 天気予報API
-  
+
 - [Dash](https://dash.plotly.com/) - Webダッシュボードフレームワーク
-  
+
 - [Plotly](https://plotly.com/) - インタラクティブグラフ
-  
+
 - [Pandas](https://pandas.pydata.org/) - データ処理
-  
+
 - [NumPy](https://numpy.org/) - 数値計算
-  
-
-## 📈 データソース
-
-天気データはOpen-Meteoから提供されています（CC BY 4.0）。
-
-[https://open-meteo.com/](https://open-meteo.com/)
 
 ---
 
