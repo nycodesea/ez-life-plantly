@@ -1,0 +1,5 @@
+{
+    "timezone":"Asia/Tokyo", /*タイムゾーン*/
+    "latitude": 35.6895, /*緯度*/
+    "longitude": 139.6917 /*経度*/
+}

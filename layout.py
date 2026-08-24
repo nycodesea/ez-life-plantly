@@ -317,8 +317,6 @@ def create_layout(
                             "height": "100%",
                         },
                     ),
-                    # right
-                    # html.Div(""),
                 ],
                 className="Lower-graph",
                 style={
