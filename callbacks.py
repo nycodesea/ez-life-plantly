@@ -7,6 +7,7 @@ from cards import build_info_card, build_insight_card
 from graphs import build_past7days_figure, build_future7days_figure, build_today_figure
 import weather
 import sensor
+import requests
 
 
 def register_callbacks(app, weather_data):
@@ -237,3 +238,23 @@ def register_callbacks(app, weather_data):
             html.Div(f"{moisture}", style={"fontSize": "28px"}),
             html.Div(f"Dry Days: {dry_days}", style={"fontSize": "14px"}),
         ]
+
+    # --- Manual Watering Callback ---
+    @app.callback(
+        Output("watering-status", "children"),
+        Input("watering-button", "n_clicks"),
+        prevent_initial_call=True,
+    )
+    def manual_watering(n_clicks):
+        try:
+            response = requests.post(
+                "http://192.168.3.165/api/manual_watering",
+                timeout=20,
+            )
+
+            response.raise_for_status()
+
+            return "💧 Watering started!"
+
+        except requests.RequestException as e:
+            return f"❌ Watering failed: {e}"

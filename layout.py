@@ -99,6 +99,32 @@ def create_layout(
                     # Info card Top-right
                     html.Div(
                         [
+                            # Manual Watering Button
+                            html.Div(
+                                [
+                                    html.Button(
+                                        "Manual Watering",
+                                        id="watering-button",
+                                        n_clicks=0,
+                                        style={
+                                            "backgroundColor": "#4dabf7",
+                                            "color": "white",
+                                            "border": "none",
+                                            "borderRadius": "20px",
+                                            "padding": "8px 16px",
+                                            "fontSize": "14px",
+                                            "cursor": "pointer",
+                                        },
+                                    ),
+                                    html.Div(
+                                        id="watering-status",
+                                        style={
+                                            "marginTop": "8px",
+                                            "fontSize": "14px",
+                                        },
+                                    ),
+                                ],
+                            ),
                             # Soil moisture card
                             html.Div(
                                 [
