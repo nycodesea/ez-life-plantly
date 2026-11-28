@@ -1,5 +1,5 @@
 # Plantly 🌱
-[Japanese Readme](./README_ja.md)
+[Japanese](./README_ja.md)
 
 A weather-powered dashboard that helps you make better plant care decisions.
 
