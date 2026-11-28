@@ -1,5 +1,6 @@
 # Plantly 🌱
 [Japanese Readme](./README_ja.md)
+
 A weather-powered dashboard that helps you make better plant care decisions.
 
 Plantly analyzes weather forecasts and recent rainfall data to provide simple insights about watering, temperature, rain, and UV conditions.
